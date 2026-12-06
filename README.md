@@ -9,12 +9,10 @@ I'm interested in many topics including Machine Learning, programming language t
 [![My Skills](https://skillicons.dev/icons?i=js,html,cs,cpp,py,unity)](https://skillicons.dev)   
 [![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=madlollipop03)](https://codeforces.com/profile/madlollipop03)    
 [![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=lollipop03)](https://solved.ac/lollipop03)   
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lollipop03&layout=compact&theme=tokyonight)   
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=lollipop03&layout=compact&langs_count=4&hide_values=true&theme=shadow_blue)](https://github-stats-extended.vercel.app/api/top-langs?username=lollipop03&layout=compact&langs_count=4&hide_values=true&theme=shadow_blue)
 ### 🌱 I’m currently learning
 Language: C, C++, Python, Java, Javascript(React.js)   
 Topics: Machine Learning, Data strucutre & Algorithms   
-At School: Unix Programming, Data structure, Algorithms, C-Programming, Artificial Intelligence, Intro. to Creative design
 
 <!--
 
